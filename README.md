@@ -68,6 +68,8 @@ REQUIREMENTS
 
 
 HOW TO RUN THE APPLICATION
+
 Step1- Open a terminal and run: server.py
+
 Step2- Open terminal x times for x Clients and run: clients.py every time, then type Username
 
